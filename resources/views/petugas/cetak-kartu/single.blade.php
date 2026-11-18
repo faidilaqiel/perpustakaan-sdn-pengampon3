@@ -35,40 +35,48 @@
         .box-konten-utama {
             position: absolute;
             top: 348px;
-            left: 147px;
-            width: 308px;
+            left: 136px;
+            width: 330px;
             height: 284px;
             display: flex;
             align-items: center;
             justify-content: center;
             text-align: center;
+            border-radius: 36px;
             overflow: hidden;
-            border-radius: 20px;
+            padding: 8px;
+            box-sizing: border-box;
         }
 
         .box-konten-utama img {
-            max-width: 260px;
-            max-height: 260px;
+            max-width: 250px;
+            max-height: 250px;
             width: auto;
             height: auto;
             object-fit: contain;
             display: block;
             margin: auto;
+            border-radius: 12px;
         }
 
-        /* Kotak Putih Bawah: Nama Anggota (Center, Ukuran 12pt / Proporsional & Auto Wrap / Singkat jika panjang) */
+        /* Kotak Putih Bawah: Nama Anggota (Center, Ukuran 12pt / Proporsional & Auto Expand ke Bawah jika Nama Panjang) */
         .box-nama-anggota {
             position: absolute;
-            top: 662px;
-            left: 36px;
-            width: 530px;
-            height: 85px;
+            top: 686px;
+            left: 32px;
+            width: 538px;
+            min-height: 82px;
+            background: #ffffff;
+            border: 3.5px solid #0056b3;
+            border-radius: 42px;
             display: flex;
             align-items: center;
             justify-content: center;
             text-align: center;
-            padding: 0 16px;
-            overflow: hidden;
+            padding: 10px 22px;
+            box-sizing: border-box;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+            z-index: 10;
         }
 
         .box-nama-anggota h3 {
@@ -76,11 +84,13 @@
             font-weight: 900;
             color: #0f172a;
             letter-spacing: 0.5px;
-            line-height: 1.25;
+            line-height: 1.3;
             text-transform: uppercase;
             text-align: center;
             word-break: break-word;
-            max-width: 100%;
+            margin: 0;
+            padding: 0;
+            width: 100%;
         }
 
         @media print {
