@@ -167,14 +167,14 @@
             {{-- MOBILE HEADER --}}
             <div class="flex md:hidden items-center gap-3 w-full justify-between">
                 <div class="flex items-center gap-3">
-                    @if(Auth::user()->photo && file_exists(public_path('photos/' . Auth::user()->photo)))
+                    @if(Auth::check() && Auth::user()->photo && file_exists(public_path('photos/' . Auth::user()->photo)))
                         <img src="{{ asset('photos/' . Auth::user()->photo) }}" class="w-10 h-10 rounded-full object-cover border-2 border-green-500">
                     @else
                         <div class="w-10 h-10 bg-green-100 text-green-600 rounded-full flex items-center justify-center font-bold text-lg border border-green-200">{{ substr(Auth::user()->name ?? 'A', 0, 1) }}</div>
                     @endif
                     <div>
                         <p class="text-xs text-gray-500">Selamat datang,</p>
-                        <p class="text-sm font-bold text-gray-800 truncate max-w-[150px]">{{ Auth::user()->name }}</p>
+                        <p class="text-sm font-bold text-gray-800 truncate max-w-[150px]">{{ Auth::user()->name ?? 'Pengguna' }}</p>
                     </div>
                 </div>
                 <div class="flex items-center gap-2">
@@ -338,7 +338,7 @@
         // ══════════════════════════════════════════════
         //  PETUGAS: Poll pending loan requests
         // ══════════════════════════════════════════════
-        @if(Auth::user()->role === 'petugas')
+        @if(Auth::check() && Auth::user()->role === 'petugas')
         function pollPetugasNotif() {
             fetch('{{ route("petugas.api.cekNotifikasi") }}')
                 .then(r => r.json())
@@ -390,7 +390,7 @@
         // ══════════════════════════════════════════════
         //  SISWA / GURU: Poll own notification column
         // ══════════════════════════════════════════════
-        @if(in_array(Auth::user()->role, ['siswa', 'guru']))
+        @if(Auth::check() && in_array(Auth::user()->role, ['siswa', 'guru']))
         let siswaNotifShown = false;
 
         function pollSiswaNotif() {
