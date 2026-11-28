@@ -21,7 +21,7 @@
 ## 📖 Deskripsi Aplikasi & Fitur Unggulan
 Aplikasi **Perpustakaan Digital SDN Pengampon 3** adalah sistem informasi manajemen perpustakaan sekolah dasar berbasis web *full-stack* yang mentransformasikan pencatatan manual menjadi serba otomatis dan cerdas:
 
-1. **Multi-Role Authentication**: Akses khusus untuk **Petugas Perpustakaan (Faidil Aqiel)**, **Siswa**, **Guru**, dan **Kepala Sekolah (H. Noni Risanto, M.Pd.I.)**.
+1. **Multi-Role Authentication**: Akses khusus untuk **Petugas Perpustakaan**, **Siswa**, **Guru**, dan **Kepala Sekolah**.
 2. **Katalog & Peminjaman Mandiri**: Siswa dapat mencari koleksi buku dan mengajukan pinjam mandiri (maksimal 2 buku, durasi 7 hari).
 3. **Sirkulasi Real-Time & Scan QR Code**: Petugas dapat menyetujui peminjaman, memproses pengembalian, dan memindai Kartu Anggota berbasis QR Code menggunakan kamera laptop/HP.
 4. **Kalkulasi & Pembebasan Denda (Waiver)**: Perhitungan denda otomatis (Rp 1.000/hari) saat terlambat serta fitur pembebasan denda berdasar kebijakan petugas.
