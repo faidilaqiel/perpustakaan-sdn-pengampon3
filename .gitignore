@@ -25,3 +25,11 @@ Thumbs.db
 chatbot-server/node_modules/
 chatbot-server/.env
 
+# Sensitive & Local Configuration Files
+KNOWLEDGE_BASE_PUSTAKAAI.*
+nixpacks.toml
+vite.config.js
+*.sql
+test_*.php
+
+
